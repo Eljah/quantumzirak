@@ -17,5 +17,6 @@
     <module>echo-records</module>
     <module>echo-scramble</module>
     <module>echo-decode</module>
+    <module>echo-scale</module>
   </modules>
 </project>

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 cd "$(dirname "$0")"
-for module in echo-study echo-next echo-tests echo-xeb echo-grid echo-time echo-sync echo-watch echo-records echo-scramble echo-decode
+for module in echo-study echo-next echo-tests echo-xeb echo-grid echo-time echo-sync echo-watch echo-records echo-scramble echo-decode echo-scale
 do
     (
         cd "$module"
