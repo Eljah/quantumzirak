@@ -11,5 +11,6 @@
     <module>echo-tests</module>
     <module>echo-xeb</module>
     <module>echo-grid</module>
+    <module>echo-time</module>
   </modules>
 </project>
