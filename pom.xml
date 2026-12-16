@@ -18,5 +18,6 @@
     <module>echo-scramble</module>
     <module>echo-decode</module>
     <module>echo-scale</module>
+    <module>echo-learn</module>
   </modules>
 </project>
