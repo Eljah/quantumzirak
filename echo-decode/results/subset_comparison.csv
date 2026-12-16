@@ -1,0 +1,2 @@
+n,best_single,correct_single,correct_xor,gap_pp,fixed_xor_lower95_pp,independent_xor_pct,pair_bits,sum_single_bits,interaction_excess_bits,extra_bits_all
+19992,q1,10946,15588,23.2192877151,20.7710511881,50.2472644706,0.248077361381,0.004005029471,0.244072331910,0.003822260738

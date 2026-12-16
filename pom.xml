@@ -16,5 +16,6 @@
     <module>echo-watch</module>
     <module>echo-records</module>
     <module>echo-scramble</module>
+    <module>echo-decode</module>
   </modules>
 </project>
