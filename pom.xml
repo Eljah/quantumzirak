@@ -20,5 +20,6 @@
     <module>echo-scale</module>
     <module>echo-learn</module>
     <module>echo-meter</module>
+    <module>echo-range</module>
   </modules>
 </project>
