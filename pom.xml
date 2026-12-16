@@ -12,5 +12,6 @@
     <module>echo-xeb</module>
     <module>echo-grid</module>
     <module>echo-time</module>
+    <module>echo-sync</module>
   </modules>
 </project>
