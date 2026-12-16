@@ -10,5 +10,6 @@
     <module>echo-next</module>
     <module>echo-tests</module>
     <module>echo-xeb</module>
+    <module>echo-grid</module>
   </modules>
 </project>
