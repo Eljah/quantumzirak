@@ -1,0 +1,10 @@
+experiment,scenario,Ce_relative_to_emission_us,Ce_vs_Is,Pe_vs_Is,I,sI,V,sV
+Vienna,I,,before,before,0.956,0.008,0.950,0.020
+Vienna,II,,spacelike,spacelike,0.955,0.007,0.951,0.018
+Vienna,III,,before,spacelike,0.953,0.009,0.952,0.018
+Vienna,IV,,after,after,0.957,0.007,0.946,0.021
+Vienna,V,,spacelike,after,0.957,0.007,0.943,0.021
+Vienna,VI,,before,after,0.954,0.008,0.950,0.019
+Canaries,II,454,spacelike,spacelike,0.932,0.002,0.756,0.002
+Canaries,IIprime,0,spacelike,spacelike,0.930,0.002,0.776,0.002
+Canaries,III,-721,before,spacelike,0.928,0.001,0.751,0.001

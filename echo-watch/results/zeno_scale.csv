@@ -1,0 +1,3 @@
+rate_MHz,quoted_scale,median_implied,min_implied,max_implied,outer_normalization,F_at_zero_reported,F_at_zero_quoted_scale,F_at_zero_median_scale,rmse_quoted,rmse_median
+1,0.867000,0.86679862,0.85912045,0.87003548,0.85693710,0.41204300,0.42499376,0.42466277,0.00230154,0.00225927
+2,0.637000,0.79082433,0.78505255,0.79303379,0.77942693,1.11574600,0.71673884,1.13130117,0.19380907,0.00266185
