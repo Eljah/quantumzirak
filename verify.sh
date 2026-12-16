@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+for module in echo-study echo-next echo-tests echo-xeb
+do
+    (
+        cd "$module"
+        printf '\n%s\n' "$module"
+        java -Xmx1g -Djava.util.concurrent.ForkJoinPool.common.parallelism=4 -jar "target/$module-1.0.jar"
+        if [[ -f INPUTS.sha256 ]]; then sha256sum --check INPUTS.sha256; fi
+        sha256sum --check CHECKSUMS.sha256
+    )
+done
