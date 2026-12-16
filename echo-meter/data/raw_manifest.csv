@@ -1,0 +1,16 @@
+path,git_blob,settings,shots,spectator_bits
+H1-1/2022_06_09/Measurement_crosstalk.json,6faf264424d32cebb689a48f61da71fae36108b3,10,10000,50000
+H1-1/2023_01_20/Measurement_crosstalk.json,22bd7f9ab30ba5e25ebba042e274a2bb74531fd4,10,1000,5000
+H1-1/2023_07_17/Measurement_crosstalk.json,b3c4a4508855ed37cae3c8713929de167103cdfa,12,12000,60000
+H1-1/2024_04_10/Measurement_crosstalk.json,eb7266b9d90fc04aa99140dd30f20f1d13d0211e,12,12000,60000
+H1-1/2025_05_02/MCMR_crosstalk.json,b6bbc7cb95e90203939322c8f19f32a2aadf0f59,8,8000,40000
+H1-2/2022_06_09/Measurement_crosstalk.json,d9f705f660db2750eb76f8cc5902a76429b4868b,5,5000,15000
+H1-2/2023_08_21/Measurement_crosstalk.json,1e7b65d251d7fd5553223eab44f34dff29876169,12,12000,60000
+H2-1/2023_03_10/Measurement_crosstalk.json,85e1f45726325a2c47d162841c10b36a214b9c7f,12,12000,48000
+H2-1/2024_05_20/Measurement_crosstalk.json,de97dee6f2f00c8e9ba85d26641ca5f3499a08b5,8,8000,32000
+H2-1/2025_04_30/Measurement_crosstalk.json,8b41fc74e051d13c54fbd7126691bcb428a81748,8,8000,32000
+H2-2/2024_12_06/Measurement_crosstalk.json,6c97a66f7f7602c5f8661c166790f1042138813e,0,0,0
+H2-2/2025_05_29/Measurement_crosstalk.json,900b431bfcd7c7eade3d9033275d7716031bb66d,8,8000,32000
+H2-2/2025_08_28/Measurement_crosstalk.json,8a87b79f1d89f8f379f8d4daf8fe4bbda253462e,8,8000,32000
+REIMEI/2025_01_26/Measurement_crosstalk.json,86ad54739246f3e2fbe6f4badd7c907ac36e44de,8,8000,40000
+REIMEI/2025_06_18/Measurement_crosstalk.json,dd418099a80350e873506fb31406a7bbb3af9375,8,8000,40000

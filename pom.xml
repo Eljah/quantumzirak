@@ -19,5 +19,6 @@
     <module>echo-decode</module>
     <module>echo-scale</module>
     <module>echo-learn</module>
+    <module>echo-meter</module>
   </modules>
 </project>

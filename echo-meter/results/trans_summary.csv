@@ -1,0 +1,2 @@
+n,raw_retained_pct,fit_c0,fit_k,fit_k_se_local,fit_retained_pct,fit_rate_khz,matrix_rate_khz,log_loss_pct,log_loss_lo_pct,log_loss_hi_pct,abrupt_component_pct,abrupt_lo_pct,abrupt_hi_pct,core_n,min_loss_pct,max_loss_pct,min_upper_whisker_loss_pct
+51,97.9080886539,1.00365742570,0.0206287455142,0.000984018192909,97.9582571494,41.0395852296,41.0658348846,2.05056896737,1.86121462940,2.23955795472,-0.408160013363,-1.21743853842,0.394647969261,12,0.112354647476,6.95391762604,0.213007095863
