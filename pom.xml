@@ -21,5 +21,6 @@
     <module>echo-learn</module>
     <module>echo-meter</module>
     <module>echo-range</module>
+    <module>echo-sky</module>
   </modules>
 </project>
