@@ -1,0 +1,7 @@
+predictor,target,pearson,p_single,p_max6
+purity_mean1_6,observed_return,0.191597098101,0.18333,0.54162
+purity_mean1_6,observed_weight,-0.147380438293,0.30743,0.75964
+exact_return,observed_return,0.099375925472,0.48631,0.93888
+exact_return,observed_weight,-0.149886764972,0.30064,0.74758
+exact_weight,observed_return,-0.108317810758,0.45672,0.91403
+exact_weight,observed_weight,0.197294686077,0.16955,0.51266

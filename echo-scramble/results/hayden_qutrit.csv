@@ -1,0 +1,3 @@
+circuit,F_mean,basis_min,eigen_min,eigen_max,basis_max,lower_gap_vs_EB,neg_floor
+scramble,0.5664318,0.5447021,0.5542500,0.5837833,0.5962057,0.0542500,0.1084999
+identity,0.3309457,0.3026151,0.3145854,0.3488627,0.3667212,-0.1854146,0.0000000

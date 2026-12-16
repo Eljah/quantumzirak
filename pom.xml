@@ -15,5 +15,6 @@
     <module>echo-sync</module>
     <module>echo-watch</module>
     <module>echo-records</module>
+    <module>echo-scramble</module>
   </modules>
 </project>
