@@ -1,0 +1,5 @@
+state,mode,qmi_all,S_system_lower,global_dephasing_gain_lower,separable_weight_upper
+A,central,1.6863590,0.8431795,0.6863590,0.3136410
+A,low,1.6607676,0.8303838,0.6607676,0.3392324
+B,central,1.6584735,0.8292368,0.6584735,0.3415265
+B,low,1.6388888,0.8194444,0.6388888,0.3611112

@@ -14,5 +14,6 @@
     <module>echo-time</module>
     <module>echo-sync</module>
     <module>echo-watch</module>
+    <module>echo-records</module>
   </modules>
 </project>

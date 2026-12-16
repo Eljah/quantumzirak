@@ -11,3 +11,7 @@
 *.sh text eol=lf
 *.bin binary
 echo-time/data/ibm/* -text
+
+# The public JSON has no final newline. Preserve source bytes and license checksums.
+echo-records/data/*.json -text
+echo-records/data/*.txt -text
