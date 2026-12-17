@@ -1,0 +1,4 @@
+input,c4_Hz,s4_Hz,amplitude_Hz,rms_change_after_reference_Hz
+unit_cos,1.00000000,0.00000000,1.00000000,0.00000000
+unit_sin,0.00000000,1.00000000,1.00000000,0.00000000
+linear_coils,-1.32828524,-0.66812062,1.48685132,NA
