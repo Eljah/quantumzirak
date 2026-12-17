@@ -30,5 +30,6 @@
     <module>echo-ramsey</module>
     <module>echo-scan</module>
     <module>echo-update</module>
+    <module>echo-residual</module>
   </modules>
 </project>
