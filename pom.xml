@@ -25,5 +25,6 @@
     <module>echo-turn</module>
     <module>echo-rotor</module>
     <module>echo-axis</module>
+    <module>echo-speed</module>
   </modules>
 </project>
