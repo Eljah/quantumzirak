@@ -27,5 +27,6 @@
     <module>echo-axis</module>
     <module>echo-speed</module>
     <module>echo-sidere</module>
+    <module>echo-ramsey</module>
   </modules>
 </project>
