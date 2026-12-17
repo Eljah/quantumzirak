@@ -23,5 +23,6 @@
     <module>echo-range</module>
     <module>echo-sky</module>
     <module>echo-turn</module>
+    <module>echo-rotor</module>
   </modules>
 </project>

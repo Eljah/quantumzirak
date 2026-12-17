@@ -1,0 +1,2 @@
+spin_Hz,t1_points,step_us,static_fwhm_Hz,rotating_fwhm_Hz,scans,acquisition_dwell_us
+2000,32,1000,350,60,2,200
