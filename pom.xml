@@ -29,5 +29,6 @@
     <module>echo-sidere</module>
     <module>echo-ramsey</module>
     <module>echo-scan</module>
+    <module>echo-update</module>
   </modules>
 </project>
