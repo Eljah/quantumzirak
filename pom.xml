@@ -28,5 +28,6 @@
     <module>echo-speed</module>
     <module>echo-sidere</module>
     <module>echo-ramsey</module>
+    <module>echo-scan</module>
   </modules>
 </project>
