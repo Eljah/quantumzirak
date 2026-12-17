@@ -1,0 +1,4 @@
+axis,raw_Hz,raw_stat_Hz,model_Hz,model_error_Hz,comp_Hz,comp_stat_Hz
+x,-0.51,0.04,-0.46,0.10,-0.30,0.08
+y,2.50,0.04,2.67,0.25,-0.05,0.09
+z,8.07,0.03,7.74,0.30,0.00,0.07

@@ -22,5 +22,6 @@
     <module>echo-meter</module>
     <module>echo-range</module>
     <module>echo-sky</module>
+    <module>echo-turn</module>
   </modules>
 </project>
