@@ -33,5 +33,6 @@
     <module>echo-residual</module>
     <module>echo-power</module>
     <module>echo-common</module>
+    <module>echo-delay</module>
   </modules>
 </project>

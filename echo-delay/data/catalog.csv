@@ -1,0 +1,14 @@
+source,records,interval_matches,centers_in_band,centers_after_mask,calibration_or_cw_hz,url,sha256
+GWTC-2,39,,,,,https://gwosc.org/eventapi/json/GWTC-2/,7e99237d0a275cb0e6dbeeb248df8a466649fc749013b98012b2c07d8d340884
+GWTC-2.1-confident,54,1238302720:GW190403_051519-v1@1238303737.2,,,,https://gwosc.org/eventapi/json/GWTC-2.1-confident/,93f8e0fd6aba115f81dc953d30adc66d048aba23682271ed9218283233d5f659
+GWTC-2.1-marginal,2,,,,,https://gwosc.org/eventapi/json/GWTC-2.1-marginal/,b6c79d0938cbf45211a4c31dc1dd09554d09de5b99a91a4e1c7f17a471972d61
+GWTC-2.1-auxiliary,2,,,,,https://gwosc.org/eventapi/json/GWTC-2.1-auxiliary/,db42ed84abfce157defd0b1477058141f7c13b70672d0b088447a4bdd59c4870
+IAS-O3a,42,,,,,https://gwosc.org/eventapi/json/IAS-O3a/,458b57af23091350bd76c5c6be17b16565f4c03adf6b1214220a502b810b9efa
+O3_IMBH_marginal,5,,,,,https://gwosc.org/eventapi/json/O3_IMBH_marginal/,81dc34aaa852f35d38e1641d6c08ebe0861eb14649e7d683b2a9ca39977496d3
+O3_Discovery_Papers,8,,,,,https://gwosc.org/eventapi/json/O3_Discovery_Papers/,6f7887ab0c867302cbda5aa8bf02d788a3dcb8b63cc5f7324f23b779ce2b456d
+GWTC,492,1238302720:GW190403_051519-v1@1238303737.2,,,,https://gwosc.org/eventapi/json/GWTC/,781bb3c1811dddc342f093c9f8ee803a78e7f21e894410d6ac328907fa28371a
+H1_DETCHAR,75,,,,,https://gwosc.org/static/injections/o3a/H1_detchar_inj.txt,8ffa2929c38e35c64011157fb3cb23b3b472a1b898d4307aa58d4bf36ed3bb91
+L1_DETCHAR,84,,,,,https://gwosc.org/static/injections/o3a/L1_detchar_inj.txt,6199c42574cfbaa8b722c0207074ae5a571354d1b17de6e5820203b4590cf95c
+H1_C01,498,,51,47,1083.7|1153.1,https://dcc.ligo.org/public/0175/T2100153/001/O3aH1lines_gated_v1_3.csv,6a2ead520f864eae6c4cce4798c8703b47ba6ac5ffd92430253b21438d6477e3
+L1_C01,221,,26,24,1083.1|1153.1,https://dcc.ligo.org/public/0175/T2100153/001/O3aL1lines_gated_v1_3.csv,f22078b9a1ba80f527e88b761afd1ff6eaca5cfed544ee27038c3359453980c0
+CW_epoch_start,18,,2,0,1220.435|1390.807,https://gwosc.org/O3/O3April1_injection_parameters/,a95b6035e4deeef81163d320b4b5c7353ab2a6ddbf36f33d64c8f7edcca083ce
