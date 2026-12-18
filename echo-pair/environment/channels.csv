@@ -1,0 +1,9 @@
+catalog,site,channel,fs,catalog_sha256,catalog_url
+O3,H1,H1:PEM-EY_MAINSMON_EBAY_1_DQ,1024,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O3,H1,H1:PEM-VAULT_MAG_1030X195Y_COIL_X_DQ,4096,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O3,H1,H1:PEM-VAULT_MAG_1030X195Y_COIL_Y_DQ,4096,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O3,L1,L1:PEM-EY_MAINSMON_EBAY_1_DQ,1024,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O3,L1,L1:PEM-EY_VAULT_MAG_LEMI_X_DQ,4096,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O3,L1,L1:PEM-EY_VAULT_MAG_LEMI_Y_DQ,4096,2ac2c759482e08101b43c0cde556bcf115c468f0b119c3b12e6c318e14cb17ee,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O3_bulk_aux_channel_list.csv
+O4,H1,H1:PEM-EY_MAINSMON_EBAY_1_DQ,8192,6e14a29445790b6d360be4fb5ccccad9a4356a5fe7b5015399226dc0e6188a3f,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O4_bulk_aux_channel_list.csv
+O4,L1,L1:PEM-EY_MAINSMON_EBAY_1_DQ,8192,6e14a29445790b6d360be4fb5ccccad9a4356a5fe7b5015399226dc0e6188a3f,https://git.ligo.org/gwosc/tutorials/gwosc-aux-tutorials/-/raw/main/Channels/O4_bulk_aux_channel_list.csv

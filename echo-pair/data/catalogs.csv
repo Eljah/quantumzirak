@@ -1,0 +1,15 @@
+catalog,events,hits,matches,nearest_seconds,url,sha256
+GWTC,492,0,,653.2,https://gwosc.org/eventapi/json/GWTC/,781bb3c1811dddc342f093c9f8ee803a78e7f21e894410d6ac328907fa28371a
+GWTC-1-confident,11,0,,1985921.5,https://gwosc.org/eventapi/json/GWTC-1-confident/,23492954554aac562906cd0d84356be599760e400ac65f50d3d814ec7a856a3d
+GWTC-1-marginal,14,0,,27054.3,https://gwosc.org/eventapi/json/GWTC-1-marginal/,2b9c540ae2308132c095328ac6e2eeab9277e219d338f4ac253c5e8be25bcd5e
+GWTC-2,39,0,,28398.9,https://gwosc.org/eventapi/json/GWTC-2/,7e99237d0a275cb0e6dbeeb248df8a466649fc749013b98012b2c07d8d340884
+GWTC-2.1-confident,54,0,,28399.0,https://gwosc.org/eventapi/json/GWTC-2.1-confident/,93f8e0fd6aba115f81dc953d30adc66d048aba23682271ed9218283233d5f659
+GWTC-2.1-marginal,2,0,,88621.7,https://gwosc.org/eventapi/json/GWTC-2.1-marginal/,b6c79d0938cbf45211a4c31dc1dd09554d09de5b99a91a4e1c7f17a471972d61
+GWTC-2.1-auxiliary,2,0,,380175.7,https://gwosc.org/eventapi/json/GWTC-2.1-auxiliary/,db42ed84abfce157defd0b1477058141f7c13b70672d0b088447a4bdd59c4870
+GWTC-3-confident,35,0,,25536.0,https://gwosc.org/eventapi/json/GWTC-3-confident/,e892790dd548e4b41248c771bbe658f9edc8b41cedbfbe0c0ebea7a55f3ccdb7
+GWTC-3-marginal,7,0,,15433.0,https://gwosc.org/eventapi/json/GWTC-3-marginal/,8da8e0978812db9ca2dddb23284d2cfc90d7c72d989c1800b2e3b41d62a8b53c
+GWTC-4.0,129,0,,653.2,https://gwosc.org/eventapi/json/GWTC-4.0/,8d16fe7c53e6f23eda875f9f99c736579c8d4edb36932f9d5736414b777cb913
+GWTC-4.1,140,0,,653.2,https://gwosc.org/eventapi/json/GWTC-4.1/,849af85ce012767a7b9b126ebe994264c3a7a252a3489a3a6947b7bb42a70523
+IAS-O3a,42,0,,28398.9,https://gwosc.org/eventapi/json/IAS-O3a/,458b57af23091350bd76c5c6be17b16565f4c03adf6b1214220a502b810b9efa
+O3_IMBH_marginal,5,0,,853400.5,https://gwosc.org/eventapi/json/O3_IMBH_marginal/,81dc34aaa852f35d38e1641d6c08ebe0861eb14649e7d683b2a9ca39977496d3
+O3_Discovery_Papers,8,0,,951080.6,https://gwosc.org/eventapi/json/O3_Discovery_Papers/,6f7887ab0c867302cbda5aa8bf02d788a3dcb8b63cc5f7324f23b779ce2b456d

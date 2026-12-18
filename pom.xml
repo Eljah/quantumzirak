@@ -34,5 +34,6 @@
     <module>echo-power</module>
     <module>echo-common</module>
     <module>echo-delay</module>
+    <module>echo-pair</module>
   </modules>
 </project>
