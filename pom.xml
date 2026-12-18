@@ -32,5 +32,6 @@
     <module>echo-update</module>
     <module>echo-residual</module>
     <module>echo-power</module>
+    <module>echo-common</module>
   </modules>
 </project>
